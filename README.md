@@ -5,6 +5,7 @@ Useful lists about interesting online tools + resources
 
 ## Web
 + [ImageOptim](https://imageoptim.com/online) - JPEG and PNG compressors with special secret artisan-crafted settings.
++ [LobbyClip photo layout](https://www.lobbyclip.com/) - Combine two photos and export a layout PNG for free without signup; separate AI duo-video generation is paid.
 + [GTmetrix](https://gtmetrix.com/) - GTmetrix gives you insight on how well your site loads and provides actionable recommendations on how to optimize it.
 + [crontab guru](https://crontab.guru/) - The quick and simple editor for cron schedule expressions.
 + [loading.io](https://loading.io/) - Build Your Ajax Loading Icons with SVG/CSS/GIF/APNG!.
