@@ -4,6 +4,7 @@ Useful lists about interesting online tools + resources
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)
 
 ## Web
++ [Eat the Earth utensil calculator](https://www.eattheearthguide.fyi/upgrades) - Enter a calorie total to calculate unlocked utensils and the remaining calories for the next unlock, without registration.
 + [ImageOptim](https://imageoptim.com/online) - JPEG and PNG compressors with special secret artisan-crafted settings.
 + [GTmetrix](https://gtmetrix.com/) - GTmetrix gives you insight on how well your site loads and provides actionable recommendations on how to optimize it.
 + [crontab guru](https://crontab.guru/) - The quick and simple editor for cron schedule expressions.
